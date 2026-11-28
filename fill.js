@@ -1,7 +1,8 @@
 // Кириллический текст в виндовс кодровке UTF-8
 // КУЧА закладок от Владимира Чаплинского
-//LinkT("http","2026.09.01","keyword","GitHub project search","descr");
+//LinkT("http","2026.12.01","keyword","GitHub project search","descr");
 //
+LinkT("https://peterscript.historyrussia.org/","2026.11.28","history,история,Россия","Афтографы Петра I","Электронный архив. Собраны письма (фото) Петра 1, с расшифровкой.");
 LinkT("https://ttvrun.one/","2026.01.01","service, TV, films, torrent, online","Торрент.ТВ","Фильмы и ТВ каналы (правда какие-то странно-тематические). И вроде как есит программа для Android, но для vip клиентов.");
 LinkT("https://arte.itlibra.com/ru/articles/rag-vector-database-implementation-guide","2026.09.01","LLM,MLearning,RAG","Руководство по vector DB / RAG","vector database, Late Chunking (+recursive 512) для комплексных чанков, Contextual Retrieval, embeddings, BM25, vector search, RRF, reranking, long context, LlamaIndex, LangGraph");
 LinkT("https://www.worldtimebuddy.com/?pl=1&lid=456172,524901,5128581,756135&h=456172&hf=1","2026.09.01","time","Time converter","Наглядно показывает время в разных временных зоных (в том числе на протяжении дня), день недели и выходные.");
@@ -785,19 +786,15 @@ LinkT("http://www.render.ru/gallery/?gal_rub=28","2007.09.29","galery,foto,magaz
 LinkT("http://www.ee.vt.edu/~yufei/turbo.html","2007.09.29","turbocodes,программирование,алгоритм","Turbo Code Demo","");
 LinkT("http://faraday.ee.emu.edu.tr/eaince/ee562/Public/sova.htm","2007.09.29","программирование,turbocodes,алгоритм","Project Turbo Code -- Decoding","");
 LinkT("http://club.foto.ru","2007.09.28","foto,forum,рекомендации,galery,форум,фото,галерея","Клуб Foto.ru","");
-LinkT("http://www.foto.ru","2007.09.28","foto,магазин,фото","Магазин фототехники и портативной электроники. Фотоаппараты, фотокамеры, объектив","товары, магазин");
 LinkT("https://www.ricoh-imaging.co.jp/english/support/download_digital.html","2016.09.04","pentax,firmware,прошивка","PENTAX и Ricoh — загрузка прошивок и программ","Официальная страница загрузки прошивок и программ для цифровых камер PENTAX и Ricoh.");
-LinkT("http://www.prodtp.ru/index.php?act=idx","2007.09.28","DTP,forum,форум","ProDTP forum","");
 LinkT("http://www.kakadusoftware.com","2007.09.28","delphi компоненты,Delphi,graphics,jpeg2000,графика","Kakadu JPEG 2000 SDK Home Page","");
-LinkT("http://alglib.sources.ru","2007.09.28","Delphi,программирование,алгоритм","Алгоритмы - Библиотека алгоритмов","текст программы на C#; C++;Delphi;Free Pascal;Visual Basic 6;Zonnon! Уравнения, Матрицы, Интегрирование, Интерполяция, Оптимизация, Сортировка, Формулы, Нейросети, Комбинаторика, Графы, Статистика и пр.");
 LinkT("http://www.torry.net","2007.09.28","delphi компоненты,Delphi","Torry's Delphi Pages","");
 LinkT("http://bestgamer.ru/files/nocd","2007.09.28","Варезник,игры,gamez","NoCD скачать","Патчи к играм, трейлеры игр, сейвы");
 LinkT("http://z-oleg.com","2007.09.28","software,antivirus,безопасность,антивирус,программа","AVZ антивирус","");
-LinkT("http://search.metacrawler.com","2007.09.28","поиск","MetaCrawler Web Search Home Page","");
-LinkT("http://www.zl.lv/portal/?lang=ru","2007.09.28","справки,поиск,Латвия,каталог","zl.lv","");
+LinkT("http://search.metacrawler.com","2007.09.28","поиск","MetaCrawler Web Search Home Page","Мета поиск в интернете");
+LinkT("https://www.zl.lv/ru/","2007.09.28","справки,поиск,Латвия,каталог","zl.lv","Каталог латвийских фирм");
 LinkT("http://www.salidzini.lv","2007.09.28","магазин,поиск,Латвия","Salidzini.lv - Latvijas internetveikalu cenu","Поиск товаров по латвийским интернет-магазинам (каталог, топ)");
 LinkT("http://www.myfonts.com/WhatTheFont/","2007.09.28","fonts,DTP,шрифт","WhatTheFont : MyFonts","определитель шрифтов по загруженному образцу");
-LinkT("http://www.istockphoto.com/popular.php","2007.09.28","foto,top,фото,fotostock,фотосток","Popular Photos: Browse great images and photographs | iStockphoto.com","");
 LinkT("http://www.dreamstime.com/login.php","2007.09.28","fotostock,фотосток","Dreamstime","");
 LinkT("http://www.fotolia.com","2007.09.28","fotostock,фотосток","Fotolia.com","");
 LinkT("http://www.google.com/coop/cse?cx=012223999409229338553%3Acxchspximwc&hl=ru","2007.09.28","Delphi,поиск","Delphi rus Google search","");
