@@ -804,6 +804,8 @@ LinkT("http://www.penta-club.ru/forum/index.php?act=idx","2007.09.28","pentax,fo
 
 LinkT("http://www.dchublist.com/hub/search?m=adv&SearchHubForm[country]=LV","2012.05.31","eMule,p2p","Search hubs - DCHublist.com","хабы Латвии");
 
+LinkT("https://rt.pornhub.com/video?c=29","2025.01.01","XXX","PornHub","Порновидео, порноролики и видеоролики хорошего качества (грепповуха, гангбанг, зрелые, анальный секс)- самый известный XXX сайт с контентом 18+");
+
 LinkT("http://redtube.com/redtube/group","2010.04.27","XXX","RedTube - Free Porn - Group Porn Videos","порноролики видеоролики хорошего качества (с предпросмотром)");
 LinkT("http://pornolab.net/forum/index.php","2010.05.23","XXX,torrent","PornoLab.Net - Делитесь удовольствиями!","");
 LinkT("http://xhamster.com/","2011.09.28","XXX","xHamsters Free Porn Videos","порноролики видеоролики среднего качества в flv (mp4 тоже) (с предпросмотром)");
